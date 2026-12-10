@@ -2979,6 +2979,26 @@
         "tags":  [
                      "port"
                  ]
+    },
+        {
+        "name":  "Krillion",
+        "id":  "krillion-unlimited",
+        "flash":  false,
+        "img":  "png/krillion.png",
+        "cdn":  "html",
+        "tags":  [
+                     "html"
+                 ]
+    },
+     {
+        "name":  "Minellion",
+        "id":  "minellion",
+        "flash":  false,
+        "img":  "404.png",
+        "cdn":  "html",
+        "tags":  [
+                     "html"
+                 ]
     }
     
 ]
