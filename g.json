@@ -3019,6 +3019,36 @@
         "tags":  [
                      "html", "multiplayer"
                  ]
+    },
+    {
+        "name":  "Slither.io",
+        "id":  "realslitherio",
+        "flash":  false,
+        "img":  "https://raw.githubusercontent.com/estrog3n/img/main/gn/png/slitherio.png",
+        "cdn":  "html",
+        "tags":  [
+                     "html", "multiplayer"
+                 ]
+    },
+    {
+        "name":  "Shell Shockers",
+        "id":  "realshellshockers",
+        "flash":  false,
+        "img":  "https://raw.githubusercontent.com/ajtabjs/wl-main/c019b66d2b0b2227f0d80189f11faf645e02bf3e/realshellshockers/img/logo.svg",
+        "cdn":  "html",
+        "tags":  [
+                     "html", "multiplayer"
+                 ]
+    },
+    {
+        "name":  "Zombs.io",
+        "id":  "realzombsio",
+        "flash":  false,
+        "img":  "https://raw.githubusercontent.com/estrog3n/img/main/png/zombs-io.png",
+        "cdn":  "html",
+        "tags":  [
+                     "html", "multiplayer"
+                 ]
     }
     
 ]
