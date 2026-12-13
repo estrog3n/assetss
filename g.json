@@ -3009,6 +3009,16 @@
         "tags":  [
                      "flash"
                  ]
+    },
+       {
+        "name":  "bonk.io",
+        "id":  "bonk.io",
+        "flash":  false,
+        "img":  "png/bonkio.png",
+        "cdn":  "html",
+        "tags":  [
+                     "html", "multiplayer"
+                 ]
     }
     
 ]
