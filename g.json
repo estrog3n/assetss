@@ -3029,6 +3029,16 @@
         "tags":  [
                      "html", "multiplayer"
                  ]
+    },
+       {
+        "name":  "Chiki's Chase",
+        "id":  "chikis-chase",
+        "flash":  false,
+        "img":  "png/chiki.png",
+        "cdn":  "port",
+        "tags":  [
+                     "port"
+                 ]
     }
     
 ]
